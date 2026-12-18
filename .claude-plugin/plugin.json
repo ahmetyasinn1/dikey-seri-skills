@@ -1,0 +1,8 @@
+{
+  "name": "dikey-seri",
+  "description": "Two Turkish-language skills for planning and producing serialized vertical short-form story videos (Reels, TikTok, Shorts): start a new series, and produce the next episode.",
+  "version": "1.0.0",
+  "author": { "name": "ahmetyasinn1", "url": "https://github.com/ahmetyasinn1" },
+  "license": "MIT",
+  "keywords": ["shorts", "reels", "tiktok", "storytelling", "series", "turkish", "video"]
+}

@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "dikey-seri",
+  "description": "Turkish-language skills for serialized vertical story videos.",
+  "owner": { "name": "ahmetyasinn1", "url": "https://github.com/ahmetyasinn1" },
+  "plugins": [
+    {
+      "name": "dikey-seri",
+      "version": "1.0.0",
+      "source": "./",
+      "description": "seri-olustur (start a new series) and seri-bolum (produce the next episode). Skill text is in Turkish.",
+      "license": "MIT",
+      "keywords": ["shorts", "reels", "tiktok", "storytelling", "turkish"]
+    }
+  ]
+}
