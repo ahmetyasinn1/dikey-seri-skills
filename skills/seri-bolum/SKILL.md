@@ -96,7 +96,11 @@ Bu skill render motorundan bağımsızdır (3D sahne, 2D animasyon, görsel mont
 1. Video + aynı adla senaryo `.txt` teslim klasöründe.
 2. Yayın paketi (`references/yayin.md`): platforma göre başlık, açıklama, **5 ilgili etiket**, sabit yorum (teori sorusu + gizli ipucu imi), kapak metni (3-5 kelime), ilk saat cevap şablonları, paylaşım cümlesi.
 3. Defter: sayaç satırı, karar tablosu ("Bekliyor"), açık iplikler, kültür notları, gizli ipucu, **tam senaryo metni**.
-4. Kullanıcı istiyorsa bulut klasörüne (ör. Drive) video + senaryo. Önceki bölümün dosyalarını yalnız kullanıcı bunu kalıcı kural olarak söylediyse çöpe taşı; kalıcı silme yok.
+4. **Drive:** defterdeki `Drive yükleme` satırına bak.
+   - **Satır yoksa** (bu seride ilk kullanım) bir kere sor: "Her bölümü Google Drive'a yükleyip herkese açık link vereyim mi?" Cevabı deftere yaz (`evet` / `hayır`).
+   - **`evet`:** her bölümde sormadan video + senaryoyu yükle, ikisini de "bağlantıya sahip olan herkes görüntüleyebilir" yap, linkleri rapora yaz.
+   - **`hayır`:** yükleme ve bir daha sorma. Kullanıcı kendisi "yükle" derse yükle ve satırı `evet` yap; "artık yükleme" derse `hayır` yap.
+   - Önceki bölümün dosyalarını yalnız kullanıcı bunu kalıcı kural olarak söylediyse çöpe taşı; kalıcı silme yok.
 5. Kısa rapor: süre, sayaç başı/sonu, yeni A/B, puanlar, linkler, harcanan ses kredisi, kalan kredi, doğrulanmayan noktalar.
 
 **Yayından sonra (teslim şartı değil):** kullanıcıdan rakam iste: 3. ve 8. saniyede kalan %, sonuna kadar izleyen %, yorum, gönderme (paylaşım) sayısı; `olcum.md` tablosuna yaz.

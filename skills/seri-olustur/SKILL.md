@@ -7,11 +7,12 @@ description: Sıfırdan dikey kısa video dizisi (Instagram Reels, TikTok, YouTu
 
 Türkçe, yüzsüz (faceless), çizgi/3D karakterli, seslendirmeli dikey diziler için. Kurallar tek bir Türkçe kanalın 12 bölümlük denemesinden (örnekler o diziden) ve platform araştırmasından çıktı; kanıtın ne kadar sağlam olduğu `references/olcum.md` içinde.
 
-## 0. Önce kullanıcıya sor (en fazla 4 soru, hepsi birden)
+## 0. Önce kullanıcıya sor (en fazla 5 soru, hepsi birden)
 1. Hangi platform öncelikli? (Instagram Reels / TikTok / Shorts)
 2. Format: **interaktif** (her bölüm sonunda A/B oylaması, yorumlar hikâyeyi yönetir) mi, **düz akan** (gizem, kurallar, kitap uyarlaması; her bölüm merak sorusuyla biter) mı?
 3. Konu ya da his: aile dramı, gizem/korku, dönüşüm/meydan okuma, tarih?
 4. Ses ve çizim için elde ne var? (TTS hesabı ve kredisi, render motoru)
+5. Her bölümü Google Drive'a yükleyip herkese açık link vereyim mi? (evet/hayır) Cevabı defterdeki `Drive yükleme` satırına yaz; seri boyunca bir daha sorulmaz. Cevap gelmezse satırı yazma, yükleme de yapma; seri-bolum ilk teslimde sorar.
 Cevaplanmayan her madde için varsayılan: platform Instagram Reels; konu aile/ilişki dramaysa interaktif, gizem/korku/uyarlamaysa düz akan; araçlar sonradan sorulur. Verilen cevabı varsayılanla ezme.
 
 ## 1. Format seçimi

@@ -5,6 +5,7 @@
 - Tek cümle: ...
 - Sayaç: ... (ör. 30 gün, kasa)
 - Format: interaktif A/B | düz akan
+- Drive yükleme: evet (herkese açık link) | hayır (cevap gelmediyse bu satırı sil)
 
 ## Karakterler (değişmez)
 | Ad | Görünüş (render tanımı) | Kişilik, huylar | Ses (kilitli) |
